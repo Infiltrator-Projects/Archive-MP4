@@ -6,7 +6,7 @@ export LC_ALL=C
 cd "$(dirname "$0")/.."
 readonly pkg=infiltrator-archive-mp4 version=$(<VERSION)
 readonly directory='/System/Resources/DataTypes/Archives'
-readonly target="$directory/sample-archive-mp4.so"
+readonly target="$directory/archive-mp4.so"
 portable="dist/${pkg}_${version}_amd64.deb"
 run="dist/archive-mp4-$version-native-installer.run"
 work=$(mktemp -d)

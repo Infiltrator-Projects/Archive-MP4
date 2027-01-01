@@ -31,7 +31,7 @@ if gh release view "$tag" --json isDraft > /dev/null 2>&1; then
 else
     gh release create "$tag" "dist/$run" "dist/$deb" --target "$GITHUB_SHA" --draft \
         --title "Archive-MP4 $version" \
-        --notes 'Sample provider for the Archive v1 ABI. Both installers place sample-archive-mp4.so in /System/Resources/DataTypes/Archives. Only synthetic sample data is supported.'
+        --notes 'Both installers put archive-mp4.so in /System/Resources/DataTypes/Archives. The provider ID is archive-mp4. This version only recognises test records. Real files remain unsupported.'
 fi
 verify draft
 gh release edit "$tag" --draft=false --latest
